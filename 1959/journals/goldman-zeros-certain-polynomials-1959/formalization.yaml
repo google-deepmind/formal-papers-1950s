@@ -1,0 +1,65 @@
+version: "v0.4"
+project:
+  name: "goldman-zeros-certain-polynomials-1959"
+  description: "Lean 4 (v4.36.0) formalization of Zeros of Certain Polynomials"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Zeros of Certain Polynomials"
+    authors:
+      - "Alan J. Goldman"
+    id: "goldman-zeros-certain-polynomials-1959"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-PDM-1.0"
+    author_endorsement: "not-contacted"
+    year: 1959
+    url: "https://doi.org/10.6028/jres.063b.004"
+    source_category: "journals"
+    doi: "10.6028/jres.063b.004"
+    venue: "Journal of Research of the National Bureau of Standards, Section B, vol. 63B, no. 1 (1959), pp. 21–22"
+    note: "Journal of Research of the National Bureau of Standards article; author was National Bureau of Standards staff (1956-1979) per biographical records (affiliation not printed on the paper). Work of the United States Government, not subject to US copyright under 17 U.S.C. 105. Non-US copyright status is not asserted."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "main_theorem"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "roots_in_open_unit_disk_iff"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "lemma_1_even"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "lemma_1_odd"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "lemma_2"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "lemma_3"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "strict_superset_bernoulli_interval"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "bernoulli_denom_ne_zero"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+    - declaration: "length_ratio_tendsto"
+      file: "Papers/goldman_zeros_certain_polynomials_1959/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
